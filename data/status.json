@@ -1,21 +1,21 @@
 {
   "claude-code": {
     "ok": false,
-    "checked_at": "2026-11-29T11:07:14Z",
+    "checked_at": "2026-11-30T12:29:38Z",
     "error": "security policy anchor (zml) not found"
   },
   "codex-cli": {
     "ok": true,
-    "checked_at": "2026-11-29T11:07:19Z"
+    "checked_at": "2026-11-30T12:29:41Z"
   },
   "kimi-code": {
     "ok": false,
-    "checked_at": "2026-11-29T11:07:20Z",
+    "checked_at": "2026-11-30T12:29:43Z",
     "error": "system prompt anchor not found in bundle"
   },
   "opencode": {
     "ok": false,
-    "checked_at": "2026-11-29T11:07:21Z",
+    "checked_at": "2026-11-30T12:29:44Z",
     "error": "HTTP Error 404: Not Found"
   }
 }
