@@ -1,21 +1,22 @@
 {
   "claude-code": {
     "ok": false,
-    "checked_at": "2026-12-05T11:15:50Z",
+    "checked_at": "2026-12-06T11:01:35Z",
     "error": "security policy anchor (zml) not found"
   },
   "codex-cli": {
-    "ok": true,
-    "checked_at": "2026-12-05T11:15:54Z"
+    "ok": false,
+    "checked_at": "2026-12-06T11:01:35Z",
+    "error": "HTTP Error 403: rate limit exceeded"
   },
   "kimi-code": {
     "ok": false,
-    "checked_at": "2026-12-05T11:15:55Z",
+    "checked_at": "2026-12-06T11:01:37Z",
     "error": "system prompt anchor not found in bundle"
   },
   "opencode": {
     "ok": false,
-    "checked_at": "2026-12-05T11:15:56Z",
-    "error": "HTTP Error 404: Not Found"
+    "checked_at": "2026-12-06T11:01:37Z",
+    "error": "HTTP Error 403: rate limit exceeded"
   }
 }
