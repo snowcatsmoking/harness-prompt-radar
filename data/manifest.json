@@ -8,8 +8,8 @@
   },
   {
     "harness": "codex-cli",
-    "version_count": 39,
-    "latest_version": "0.175.0",
+    "version_count": 40,
+    "latest_version": "0.177.1",
     "latest_token_count": 1448,
     "latest_confidence": "high"
   },
