@@ -1,22 +1,21 @@
 {
   "claude-code": {
     "ok": false,
-    "checked_at": "2026-12-18T08:57:04Z",
+    "checked_at": "2026-12-19T08:43:58Z",
     "error": "__BUN,__bun section not found (binary may not be a bun-compiled executable)"
   },
   "codex-cli": {
-    "ok": false,
-    "checked_at": "2026-12-18T08:57:04Z",
-    "error": "HTTP Error 403: rate limit exceeded"
+    "ok": true,
+    "checked_at": "2026-12-19T08:44:01Z"
   },
   "kimi-code": {
     "ok": false,
-    "checked_at": "2026-12-18T08:57:05Z",
+    "checked_at": "2026-12-19T08:44:02Z",
     "error": "system prompt anchor not found in bundle"
   },
   "opencode": {
     "ok": false,
-    "checked_at": "2026-12-18T08:57:05Z",
-    "error": "HTTP Error 403: rate limit exceeded"
+    "checked_at": "2026-12-19T08:44:03Z",
+    "error": "HTTP Error 404: Not Found"
   }
 }
