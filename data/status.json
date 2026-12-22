@@ -1,21 +1,21 @@
 {
   "claude-code": {
     "ok": false,
-    "checked_at": "2026-12-21T09:50:06Z",
+    "checked_at": "2026-12-22T09:38:46Z",
     "error": "__BUN,__bun section not found (binary may not be a bun-compiled executable)"
   },
   "codex-cli": {
     "ok": true,
-    "checked_at": "2026-12-21T09:50:09Z"
+    "checked_at": "2026-12-22T09:38:49Z"
   },
   "kimi-code": {
     "ok": false,
-    "checked_at": "2026-12-21T09:50:10Z",
+    "checked_at": "2026-12-22T09:38:51Z",
     "error": "system prompt anchor not found in bundle"
   },
   "opencode": {
     "ok": false,
-    "checked_at": "2026-12-21T09:50:11Z",
+    "checked_at": "2026-12-22T09:38:52Z",
     "error": "HTTP Error 404: Not Found"
   }
 }
